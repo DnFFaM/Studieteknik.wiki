@@ -10,5 +10,5 @@
 * [Paragraph](https://www.markdowntutorial.com/lesson/7/)
 ### [My Board](https://www.markdowntutorial.com/conclusion/)
 ***
-### User story for søgemaskine for h2 forløb:
+### User story for søgemaskine for h3 forløb:
 * Besvar her...
