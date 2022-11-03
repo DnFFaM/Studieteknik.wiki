@@ -19,6 +19,9 @@
 * Systemet returnere søgeresultatet.
 * ( hvis man indtaster forkert charved menu med 3 valgmuligheder, så vises menu igen). Indtaster man søgning værdi som ikke findes, så returnere app’enen besked om, at der ikke er fundet noget match.
 ***
+### Usecase
+![Diagram 2022-11-03 10-35-21](https://user-images.githubusercontent.com/111857421/199698794-5c2a54c0-443f-4bc3-bfca-21567b91ff40.png)
+
 ### Design
 #### Mockup
 ![Fag søgning](https://user-images.githubusercontent.com/111857421/199698235-67d5bb37-4d51-4cae-a4a0-a7ed6a6972e0.png)
