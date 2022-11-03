@@ -12,5 +12,5 @@
 ***
 ### User story for søgemaskine for h3 forløb:
 * Søg på fag (test 1).
-* Søg på elev (test 2).
-* Søg på lære (test 3).
+* Søg på lære (test 2).
+* Søg på elev (test 3).
