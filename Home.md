@@ -11,6 +11,9 @@
 ### [My Board](https://www.markdowntutorial.com/conclusion/)
 ***
 ### User story for søgemaskine for h3 forløb:
-* Søg på fag (test 1).
-* Søg på lære (test 2).
-* Søg på elev (test 3).
+* Søg på fag (tast 1)
+* Søg på lærer (tast 2)
+* Søg på elev (tast 3)
+* Bruger vælger 1, 2 eller 3
+* Applikation spørger bruger efter søgningstekst.
+* Systemet returnere søgeresultatet.
