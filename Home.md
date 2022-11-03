@@ -11,4 +11,6 @@
 ### [My Board](https://www.markdowntutorial.com/conclusion/)
 ***
 ### User story for søgemaskine for h3 forløb:
-* Besvar her...
+* Søg på fag (test 1).
+* Søg på elev (test 2).
+* Søg på lære (test 3).
