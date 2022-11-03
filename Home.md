@@ -17,3 +17,4 @@
 * Bruger vælger 1, 2 eller 3
 * Applikation spørger bruger efter søgningstekst.
 * Systemet returnere søgeresultatet.
+* ( hvis man indtaster forkert charved menu med 3 valgmuligheder, så vises menu igen). Indtaster man søgning værdi som ikke findes, så returnere app’enen besked om, at der ikke er fundet noget match.
